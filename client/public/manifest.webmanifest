@@ -1,0 +1,21 @@
+{
+  "name": "Placement Preparation Tracker | BIT Mesra",
+  "short_name": "PlacementTracker",
+  "description": "AI-Powered Placement Preparation Tracker for Engineering Students. Centralize DSA, Core CS, Applications, Mock Interviews & ML Readiness.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# Dependencies & local runtime
+node_modules/
+node_runtime/
+
+# Build output
+client/dist/
+
+# Environment & secrets
+.env
+.env.*
+
+# Local database & uploaded resumes
+*.sqlite
+*.sqlite-journal
+*.db
+server/uploads/
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
